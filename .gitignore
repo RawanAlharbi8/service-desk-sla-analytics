@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+inventory_kpis.csv
+transfer_recommendations.csv
